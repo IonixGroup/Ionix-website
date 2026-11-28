@@ -123,7 +123,6 @@ h1.display{font-size:clamp(34px,5.8vw,72px);letter-spacing:-.03em}
 h2.display{font-size:clamp(23px,3.4vw,42px);line-height:1.08;letter-spacing:-.022em}
 h3.display{font-size:clamp(19px,2.2vw,26px);line-height:1.18;font-weight:400;letter-spacing:-.018em}
 .kicker{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
-.kicker .n{color:var(--terra)}
 .lead{font-size:clamp(16px,1.5vw,19px);line-height:1.7;color:var(--ink-2);font-weight:300;max-width:46ch}
 .body-copy{font-size:16.5px;line-height:1.75;color:var(--ink-2)}
 .body-copy strong{color:var(--ink);font-weight:500}
@@ -262,10 +261,9 @@ nav:not(.scrolled) .wordmark .wm-sub{color:#E6C7B4}
 .iv-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,5vw,72px);align-items:start}
 .iv-list{border-top:1px solid var(--hair)}
 .iv-row{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--hair);padding:26px 4px;cursor:pointer;display:grid;
-  grid-template-columns:auto 1fr auto;gap:16px 20px;align-items:baseline;color:var(--ink-2);transition:color .3s var(--ease),padding .3s var(--ease);font:inherit}
+  grid-template-columns:1fr auto;gap:16px 20px;align-items:baseline;color:var(--ink-2);transition:color .3s var(--ease),padding .3s var(--ease);font:inherit}
 .iv-row:hover,.iv-row[aria-current="true"]{color:var(--ink);padding-left:14px}
-.iv-row .rn{font-family:var(--mono);font-size:11px;color:var(--terra);letter-spacing:.1em}
-.iv-row .rt{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:400;line-height:1.1;grid-column:2}
+.iv-row .rt{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:400;line-height:1.1}
 .iv-row[aria-current="true"] .rt{font-style:italic}
 .iv-row .rx{align-self:center;font-family:var(--mono);font-size:16px;color:var(--hair);transition:color .3s,transform .3s}
 .iv-row:hover .rx,.iv-row[aria-current="true"] .rx{color:var(--terra);transform:translateX(3px)}
@@ -584,7 +582,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section manifesto" id="studio" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">01</span> <span data-lang="it">Lo Studio</span><span data-lang="en">The Studio</span></div>
+      <div class="kicker"><span data-lang="it">Lo Studio</span><span data-lang="en">The Studio</span></div>
       <h2 class="display" data-lang="it">Un'azienda di famiglia.<br><em>Un metodo moderno.</em></h2>
       <h2 class="display" data-lang="en">A family business.<br><em>A modern method.</em></h2>
     </div>
@@ -613,7 +611,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="interventi" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">02</span> <span data-lang="it">Interventi</span><span data-lang="en">Selected Works</span></div>
+      <div class="kicker"><span data-lang="it">Interventi</span><span data-lang="en">Selected Works</span></div>
       <h2 class="display" data-lang="it">Ambienti finiti,<br><em>tempi rispettati.</em></h2>
       <h2 class="display" data-lang="en">Finished spaces,<br><em>deadlines kept.</em></h2>
     </div>
@@ -621,22 +619,22 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       <div class="iv-list reveal" id="ivList">
         <button class="iv-row" aria-current="true" data-img="finito-cucina.jpg"
           data-cap-it="Cucina su misura" data-cap-en="Bespoke kitchen">
-          <span class="rn">01</span><span class="rt" data-lang="it">Cucina su misura</span><span class="rt" data-lang="en">Bespoke kitchen</span>
+          <span class="rt" data-lang="it">Cucina su misura</span><span class="rt" data-lang="en">Bespoke kitchen</span>
           <span class="rx">→</span>
         </button>
         <button class="iv-row" aria-current="false" data-img="finito-bagno.jpg"
           data-cap-it="Bagno in marmo" data-cap-en="Marble bathroom">
-          <span class="rn">02</span><span class="rt" data-lang="it">Bagno in marmo</span><span class="rt" data-lang="en">Marble bathroom</span>
+          <span class="rt" data-lang="it">Bagno in marmo</span><span class="rt" data-lang="en">Marble bathroom</span>
           <span class="rx">→</span>
         </button>
         <button class="iv-row" aria-current="false" data-img="slide-3.jpg"
           data-cap-it="Scala e ingresso" data-cap-en="Stair &amp; entrance">
-          <span class="rn">03</span><span class="rt" data-lang="it">Scala e ingresso</span><span class="rt" data-lang="en">Stair &amp; entrance</span>
+          <span class="rt" data-lang="it">Scala e ingresso</span><span class="rt" data-lang="en">Stair &amp; entrance</span>
           <span class="rx">→</span>
         </button>
         <button class="iv-row" aria-current="false" data-img="aerea-villa.jpg"
           data-cap-it="Villa unifamiliare" data-cap-en="Detached villa">
-          <span class="rn">04</span><span class="rt" data-lang="it">Villa unifamiliare</span><span class="rt" data-lang="en">Detached villa</span>
+          <span class="rt" data-lang="it">Villa unifamiliare</span><span class="rt" data-lang="en">Detached villa</span>
           <span class="rx">→</span>
         </button>
       </div>
@@ -653,7 +651,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
           </div>
         </div>
         <figcaption class="iv-cap">
-          <span id="ivCap">01 · <b data-lang="it">Cucina su misura</b><b data-lang="en">Bespoke kitchen</b></span>
+          <span id="ivCap"><b data-lang="it">Cucina su misura</b><b data-lang="en">Bespoke kitchen</b></span>
         </figcaption>
       </figure>
     </div>
@@ -664,7 +662,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="pacchetti" data-sec style="background:var(--bone-2)">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">03</span> <span data-lang="it">Pacchetti</span><span data-lang="en">Packages</span></div>
+      <div class="kicker"><span data-lang="it">Pacchetti</span><span data-lang="en">Packages</span></div>
       <h2 class="display" data-lang="it">Tutto incluso.<br><em>Nessuna sorpresa.</em></h2>
       <h2 class="display" data-lang="en">All inclusive.<br><em>No surprises.</em></h2>
       <p class="lead" data-lang="it">Ogni pacchetto contiene solo lavori realizzabili nel tempo indicato. Il contratto specifica esattamente cosa è compreso.</p>
@@ -750,7 +748,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="rate" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">04</span> <span data-lang="it">Rate &amp; Bonus</span><span data-lang="en">Finance &amp; Tax Bonus</span></div>
+      <div class="kicker"><span data-lang="it">Rate &amp; Bonus</span><span data-lang="en">Finance &amp; Tax Bonus</span></div>
       <h2 class="display" data-lang="it">Ristruttura ora,<br><em>paga con calma.</em></h2>
       <h2 class="display" data-lang="en">Renovate now,<br><em>pay over time.</em></h2>
     </div>
@@ -784,7 +782,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section care" id="care" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">05</span> Ionix Care</div>
+      <div class="kicker">Ionix Care</div>
       <h2 class="display" data-lang="it">Manutenzione<br><em>programmata.</em></h2>
       <h2 class="display" data-lang="en">Planned<br><em>maintenance.</em></h2>
       <p class="lead" data-lang="it">Un abbonamento che tiene il tuo appartamento in ordine: controlli periodici, urgenze prioritarie e uno sconto sulle ristrutturazioni future.</p>
@@ -817,7 +815,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="contatti" data-sec style="background:var(--bone-2)">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">06</span> <span data-lang="it">Contatti</span><span data-lang="en">Contact</span></div>
+      <div class="kicker"><span data-lang="it">Contatti</span><span data-lang="en">Contact</span></div>
       <h2 class="display" data-lang="it">Sopralluogo gratuito<br><em>in tutta Italia.</em></h2>
       <h2 class="display" data-lang="en">Free site visit<br><em>across Italy.</em></h2>
     </div>
@@ -880,7 +878,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="faq" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">07</span> <span data-lang="it">Domande frequenti</span><span data-lang="en">FAQ</span></div>
+      <div class="kicker"><span data-lang="it">Domande frequenti</span><span data-lang="en">FAQ</span></div>
       <h2 class="display" data-lang="it">Le domande<br><em>che ci fanno tutti.</em></h2>
       <h2 class="display" data-lang="en">The questions<br><em>everyone asks.</em></h2>
     </div>
@@ -1113,7 +1111,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
     stImgs.forEach(function(im, k){ im.classList.toggle('on', k === i); });
     ivDots.forEach(function(d, k){ d.classList.toggle('on', k === i); });
     var r = rows[i], lang = document.body.getAttribute('data-lang');
-    ivCap.innerHTML = r.querySelector('.rn').textContent + ' · <b>' + (lang === 'en' ? r.dataset.capEn : r.dataset.capIt) + '</b>';
+    ivCap.innerHTML = '<b>' + (lang === 'en' ? r.dataset.capEn : r.dataset.capIt) + '</b>';
   }
   rows.forEach(function(r, i){
     r.addEventListener('click', function(){ pickRow(i); });
