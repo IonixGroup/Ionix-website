@@ -328,16 +328,10 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border:0;border-radiu
 .bar b{position:relative;z-index:1;margin-left:auto;font-family:var(--serif);font-size:19px;font-weight:400}
 .fin-head{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-bottom:14px}
 .fin-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:56px}
-.fin-card{background:var(--paper);border-radius:var(--r-md);box-shadow:var(--shadow);padding:26px;border:1px solid transparent;transition:border-color .3s var(--ease),transform .3s var(--ease)}
-.fin-card:not(.is-soon):hover{border-color:var(--hair);transform:translateY(-2px)}
+.fin-card{background:var(--paper);border-radius:var(--r-md);box-shadow:var(--shadow);padding:26px}
 .fin-card.is-soon{opacity:.72}
-.fc-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.fin-card .fi{width:30px;height:30px;flex:0 0 30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:0;background:var(--hair-soft);color:var(--terra)}
-.fin-card .pn{display:block;font-family:var(--serif);font-size:clamp(19px,2vw,24px);font-weight:400}
-.fc-pr-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
-.fin-card .tag-soon{font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);border:1px solid var(--hair);border-radius:999px;padding:4px 9px;white-space:nowrap;flex:0 0 auto}
+.fin-card .pn{display:block;font-family:var(--serif);font-size:clamp(19px,2vw,24px);font-weight:400;margin-bottom:14px}
 .fin-card .pr{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--terra);margin-bottom:8px}
-.fin-card .fc-pr-row .pr{margin-bottom:0}
 .fin-card p{font-size:13.5px;color:var(--ink-2);line-height:1.6}
 @media(max-width:640px){.fin-cards{grid-template-columns:1fr}}
 
@@ -778,30 +772,18 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
     <div class="fin-head reveal"><span data-lang="it">Partner finanziari</span><span data-lang="en">Financing partners</span></div>
     <div class="fin-cards reveal">
       <div class="fin-card">
-        <div class="fc-head">
-          <span class="fi">M</span>
-          <span class="pn" data-lang="it">Rate a milestone</span><span class="pn" data-lang="en">Milestone payments</span>
-        </div>
+        <span class="pn" data-lang="it">Rate a milestone</span><span class="pn" data-lang="en">Milestone payments</span>
         <div class="pr">0% · 30% + 40% + 30%</div>
         <p data-lang="it">30% alla firma · 40% a metà lavori · 30% alla consegna. Nessun interesse, sempre disponibile.</p><p data-lang="en">30% on signing · 40% mid-works · 30% on delivery. No interest, always available.</p>
       </div>
       <div class="fin-card">
-        <div class="fc-head">
-          <span class="fi">K</span>
-          <span class="pn">Klarna</span>
-        </div>
+        <span class="pn">Klarna</span>
         <div class="pr" data-lang="it">0% · 3 rate</div><div class="pr" data-lang="en">0% · 3 instalments</div>
         <p data-lang="it">Paga in 3 rate senza interessi, direttamente al checkout. Noi incassiamo subito, tu paghi con calma.</p><p data-lang="en">Pay in 3 interest-free instalments at checkout. We get paid upfront, you pay at your own pace.</p>
       </div>
       <div class="fin-card is-soon">
-        <div class="fc-head">
-          <span class="fi">B</span>
-          <span class="pn" data-lang="it">Compass / Banche</span><span class="pn" data-lang="en">Compass / Banks</span>
-        </div>
-        <div class="fc-pr-row">
-          <div class="pr" data-lang="it">Fino a €60.000</div><div class="pr" data-lang="en">Up to €60,000</div>
-          <span class="tag-soon" data-lang="it">In arrivo</span><span class="tag-soon" data-lang="en">Coming soon</span>
-        </div>
+        <span class="pn" data-lang="it">Compass / Banche</span><span class="pn" data-lang="en">Compass / Banks</span>
+        <div class="pr" data-lang="it">In arrivo</div><div class="pr" data-lang="en">Coming soon</div>
         <p data-lang="it">Finanziamenti fino a €60.000 per i lavori più grandi.</p><p data-lang="en">Financing up to €60,000 for larger renovations.</p>
       </div>
     </div>
