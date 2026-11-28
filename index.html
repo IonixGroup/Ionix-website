@@ -286,8 +286,7 @@ nav:not(.scrolled) .wordmark .wm-sub{color:#E6C7B4}
 /* ---------- pacchetti (listino) ---------- */
 .pkg-list{border-top:1px solid var(--ink)}
 .pkg{border-bottom:1px solid var(--hair);padding:34px 4px;display:grid;
-  grid-template-columns:48px 1.4fr 1fr;gap:clamp(24px,4vw,60px);align-items:start}
-.pkg-num{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--terra);padding-top:3px}
+  grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,60px);align-items:start}
 .pkg-name{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:400;margin-bottom:12px}
 .pkg-scope-text{font-size:14.5px;color:var(--ink-2);line-height:1.7}
 .pkg-note{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-top:14px}
@@ -454,7 +453,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 /* ---------- responsive ---------- */
 @media(max-width:1080px){
   .mani-grid,.iv-grid,.pkg,.contact-grid{grid-template-columns:1fr}
-  .pkg-num{padding-top:0}
   .strip{grid-template-columns:1fr 1fr}
   .iv-figure{position:relative;top:0;order:-1;margin-bottom:8px}
   .iv-figure .stage{aspect-ratio:3/4}
@@ -675,7 +673,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 
     <div class="pkg-list reveal" id="pkgList">
       <div class="pkg">
-        <span class="pkg-num">01</span>
         <div>
           <div class="pkg-name" data-lang="it">Interventi mirati</div><div class="pkg-name" data-lang="en">Targeted works</div>
           <p class="pkg-scope-text" data-lang="it">Rifacimento bagno completo, ristrutturazione cucina, ritinteggiatura completa, sostituzione pavimenti di una stanza e piccoli interventi impiantistici.</p>
@@ -690,7 +687,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">02</span>
         <div>
           <div class="pkg-name" data-lang="it">Bilocale completo</div><div class="pkg-name" data-lang="en">Full 2-room apartment</div>
           <p class="pkg-scope-text" data-lang="it">Bagno e cucina completi, impianto elettrico e idraulico, cartongesso e partizioni, serramenti e porte interne (fino a 3 finestre e un portafinestra, oppure 4 finestre).</p>
@@ -706,7 +702,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">03</span>
         <div>
           <div class="pkg-name" data-lang="it">Trilocale, ristrutturazione totale</div><div class="pkg-name" data-lang="en">3-room, full renovation</div>
           <p class="pkg-scope-text" data-lang="it">Trilocale completo: bagno, cucina, pavimenti e impianti, riscaldamento e raffrescamento, finiture premium e progettazione architettonica inclusa.</p>
@@ -721,7 +716,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">04</span>
         <div>
           <div class="pkg-name" data-lang="it">Quadrilocale, ristrutturazione grande</div><div class="pkg-name" data-lang="en">4-room, large renovation</div>
           <p class="pkg-scope-text" data-lang="it">Ristrutturazione completa di tutti gli ambienti, fino a 120 m², con serramenti e infissi nuovi, finiture su misura e coordinamento con l'architetto.</p>
@@ -736,7 +730,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">05</span>
         <div>
           <div class="pkg-name" data-lang="it">Villa e immobili su misura</div><div class="pkg-name" data-lang="en">Villas and full properties</div>
           <p class="pkg-scope-text" data-lang="it">Villa, immobile o piano intero: ristrutturazione totale su misura, con team dedicato esclusivo e project manager assegnato.</p>
