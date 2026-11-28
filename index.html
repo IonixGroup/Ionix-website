@@ -123,7 +123,6 @@ h1.display{font-size:clamp(34px,5.8vw,72px);letter-spacing:-.03em}
 h2.display{font-size:clamp(23px,3.4vw,42px);line-height:1.08;letter-spacing:-.022em}
 h3.display{font-size:clamp(19px,2.2vw,26px);line-height:1.18;font-weight:400;letter-spacing:-.018em}
 .kicker{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
-.kicker .n{color:var(--terra)}
 .lead{font-size:clamp(16px,1.5vw,19px);line-height:1.7;color:var(--ink-2);font-weight:300;max-width:46ch}
 .body-copy{font-size:16.5px;line-height:1.75;color:var(--ink-2)}
 .body-copy strong{color:var(--ink);font-weight:500}
@@ -262,10 +261,9 @@ nav:not(.scrolled) .wordmark .wm-sub{color:#E6C7B4}
 .iv-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,5vw,72px);align-items:start}
 .iv-list{border-top:1px solid var(--hair)}
 .iv-row{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--hair);padding:26px 4px;cursor:pointer;display:grid;
-  grid-template-columns:auto 1fr auto;gap:16px 20px;align-items:baseline;color:var(--ink-2);transition:color .3s var(--ease),padding .3s var(--ease);font:inherit}
+  grid-template-columns:1fr auto;gap:16px 20px;align-items:baseline;color:var(--ink-2);transition:color .3s var(--ease),padding .3s var(--ease);font:inherit}
 .iv-row:hover,.iv-row[aria-current="true"]{color:var(--ink);padding-left:14px}
-.iv-row .rn{font-family:var(--mono);font-size:11px;color:var(--terra);letter-spacing:.1em}
-.iv-row .rt{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:400;line-height:1.1;grid-column:2}
+.iv-row .rt{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:400;line-height:1.1}
 .iv-row[aria-current="true"] .rt{font-style:italic}
 .iv-row .rx{align-self:center;font-family:var(--mono);font-size:16px;color:var(--hair);transition:color .3s,transform .3s}
 .iv-row:hover .rx,.iv-row[aria-current="true"] .rx{color:var(--terra);transform:translateX(3px)}
@@ -286,13 +284,20 @@ nav:not(.scrolled) .wordmark .wm-sub{color:#E6C7B4}
 /* ---------- pacchetti (listino) ---------- */
 .pkg-list{border-top:1px solid var(--ink)}
 .pkg{border-bottom:1px solid var(--hair);padding:34px 4px;display:grid;
-  grid-template-columns:48px 1.4fr 1fr;gap:clamp(24px,4vw,60px);align-items:start}
-.pkg-num{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--terra);padding-top:3px}
+  grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,60px);align-items:start}
 .pkg-name{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:400;margin-bottom:12px}
 .pkg-scope-text{font-size:14.5px;color:var(--ink-2);line-height:1.7}
 .pkg-note{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-top:14px}
 .pkg-aside .pkg-price{font-family:var(--serif);font-size:clamp(22px,2.4vw,30px);font-weight:400}
 .pkg-aside .pkg-dur{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-top:6px}
+.ed-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-bottom:28px}
+.ed-item{padding:24px clamp(16px,2vw,28px) 6px 0}
+.ed-item .ed-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px}
+.ed-item .ed-title{display:block;font-family:var(--serif);font-size:clamp(19px,1.8vw,25px);font-weight:400;margin-bottom:14px}
+.ed-item .ed-title i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.ed-item p{font-size:13.5px;color:var(--ink-2);line-height:1.65}
+@media(max-width:900px){.ed-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ed-grid{grid-template-columns:1fr}}
 .pkg-chips{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0}
 .chip{font-family:var(--mono);font-size:10px;letter-spacing:.06em;border:1px solid var(--hair);padding:5px 9px;color:var(--ink-3)}
 .btn-line{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
@@ -326,14 +331,6 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border:0;border-radiu
 .bar .fill{position:absolute;inset:0 auto 0 0;background:rgba(232,147,90,.16);transition:width .5s var(--ease)}
 .bar span{position:relative;z-index:1;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
 .bar b{position:relative;z-index:1;margin-left:auto;font-family:var(--serif);font-size:19px;font-weight:400}
-.fin-head{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-bottom:14px}
-.fin-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:56px}
-.fin-card{background:var(--paper);border-radius:var(--r-md);box-shadow:var(--shadow);padding:26px}
-.fin-card.is-soon{opacity:.72}
-.fin-card .pn{display:block;font-family:var(--serif);font-size:clamp(19px,2vw,24px);font-weight:400;margin-bottom:14px}
-.fin-card .pr{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--terra);margin-bottom:8px}
-.fin-card p{font-size:13.5px;color:var(--ink-2);line-height:1.6}
-@media(max-width:640px){.fin-cards{grid-template-columns:1fr}}
 
 /* ---------- care ---------- */
 .care{background:var(--bone-2)}
@@ -450,18 +447,10 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 
 .calc-solo{max-width:520px}
 .bonus-note{font-size:14.5px;line-height:1.75;color:var(--ink-2);max-width:60ch;margin-top:22px}
-.care-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair);margin-bottom:26px}
-.care-mini div{background:var(--paper);padding:22px}
-.care-mini .pk{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra)}
-.care-mini .pp{font-family:var(--serif);font-size:30px;font-weight:400;margin:8px 0 6px}
-.care-mini .pp i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-3)}
-.care-mini p{font-size:12.5px;color:var(--ink-2);line-height:1.55}
-@media(max-width:680px){.care-mini{grid-template-columns:1fr}}
 
 /* ---------- responsive ---------- */
 @media(max-width:1080px){
   .mani-grid,.iv-grid,.pkg,.contact-grid{grid-template-columns:1fr}
-  .pkg-num{padding-top:0}
   .strip{grid-template-columns:1fr 1fr}
   .iv-figure{position:relative;top:0;order:-1;margin-bottom:8px}
   .iv-figure .stage{aspect-ratio:3/4}
@@ -593,7 +582,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section manifesto" id="studio" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">01</span> <span data-lang="it">Lo Studio</span><span data-lang="en">The Studio</span></div>
+      <div class="kicker"><span data-lang="it">Lo Studio</span><span data-lang="en">The Studio</span></div>
       <h2 class="display" data-lang="it">Un'azienda di famiglia.<br><em>Un metodo moderno.</em></h2>
       <h2 class="display" data-lang="en">A family business.<br><em>A modern method.</em></h2>
     </div>
@@ -622,7 +611,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="interventi" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">02</span> <span data-lang="it">Interventi</span><span data-lang="en">Selected Works</span></div>
+      <div class="kicker"><span data-lang="it">Interventi</span><span data-lang="en">Selected Works</span></div>
       <h2 class="display" data-lang="it">Ambienti finiti,<br><em>tempi rispettati.</em></h2>
       <h2 class="display" data-lang="en">Finished spaces,<br><em>deadlines kept.</em></h2>
     </div>
@@ -630,22 +619,22 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       <div class="iv-list reveal" id="ivList">
         <button class="iv-row" aria-current="true" data-img="finito-cucina.jpg"
           data-cap-it="Cucina su misura" data-cap-en="Bespoke kitchen">
-          <span class="rn">01</span><span class="rt" data-lang="it">Cucina su misura</span><span class="rt" data-lang="en">Bespoke kitchen</span>
+          <span class="rt" data-lang="it">Cucina su misura</span><span class="rt" data-lang="en">Bespoke kitchen</span>
           <span class="rx">→</span>
         </button>
         <button class="iv-row" aria-current="false" data-img="finito-bagno.jpg"
           data-cap-it="Bagno in marmo" data-cap-en="Marble bathroom">
-          <span class="rn">02</span><span class="rt" data-lang="it">Bagno in marmo</span><span class="rt" data-lang="en">Marble bathroom</span>
+          <span class="rt" data-lang="it">Bagno in marmo</span><span class="rt" data-lang="en">Marble bathroom</span>
           <span class="rx">→</span>
         </button>
         <button class="iv-row" aria-current="false" data-img="slide-3.jpg"
           data-cap-it="Scala e ingresso" data-cap-en="Stair &amp; entrance">
-          <span class="rn">03</span><span class="rt" data-lang="it">Scala e ingresso</span><span class="rt" data-lang="en">Stair &amp; entrance</span>
+          <span class="rt" data-lang="it">Scala e ingresso</span><span class="rt" data-lang="en">Stair &amp; entrance</span>
           <span class="rx">→</span>
         </button>
         <button class="iv-row" aria-current="false" data-img="aerea-villa.jpg"
           data-cap-it="Villa unifamiliare" data-cap-en="Detached villa">
-          <span class="rn">04</span><span class="rt" data-lang="it">Villa unifamiliare</span><span class="rt" data-lang="en">Detached villa</span>
+          <span class="rt" data-lang="it">Villa unifamiliare</span><span class="rt" data-lang="en">Detached villa</span>
           <span class="rx">→</span>
         </button>
       </div>
@@ -662,7 +651,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
           </div>
         </div>
         <figcaption class="iv-cap">
-          <span id="ivCap">01 · <b data-lang="it">Cucina su misura</b><b data-lang="en">Bespoke kitchen</b></span>
+          <span id="ivCap"><b data-lang="it">Cucina su misura</b><b data-lang="en">Bespoke kitchen</b></span>
         </figcaption>
       </figure>
     </div>
@@ -673,7 +662,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="pacchetti" data-sec style="background:var(--bone-2)">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">03</span> <span data-lang="it">Pacchetti</span><span data-lang="en">Packages</span></div>
+      <div class="kicker"><span data-lang="it">Pacchetti</span><span data-lang="en">Packages</span></div>
       <h2 class="display" data-lang="it">Tutto incluso.<br><em>Nessuna sorpresa.</em></h2>
       <h2 class="display" data-lang="en">All inclusive.<br><em>No surprises.</em></h2>
       <p class="lead" data-lang="it">Ogni pacchetto contiene solo lavori realizzabili nel tempo indicato. Il contratto specifica esattamente cosa è compreso.</p>
@@ -682,7 +671,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 
     <div class="pkg-list reveal" id="pkgList">
       <div class="pkg">
-        <span class="pkg-num">01</span>
         <div>
           <div class="pkg-name" data-lang="it">Interventi mirati</div><div class="pkg-name" data-lang="en">Targeted works</div>
           <p class="pkg-scope-text" data-lang="it">Rifacimento bagno completo, ristrutturazione cucina, ritinteggiatura completa, sostituzione pavimenti di una stanza e piccoli interventi impiantistici.</p>
@@ -697,7 +685,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">02</span>
         <div>
           <div class="pkg-name" data-lang="it">Bilocale completo</div><div class="pkg-name" data-lang="en">Full 2-room apartment</div>
           <p class="pkg-scope-text" data-lang="it">Bagno e cucina completi, impianto elettrico e idraulico, cartongesso e partizioni, serramenti e porte interne (fino a 3 finestre e un portafinestra, oppure 4 finestre).</p>
@@ -713,7 +700,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">03</span>
         <div>
           <div class="pkg-name" data-lang="it">Trilocale, ristrutturazione totale</div><div class="pkg-name" data-lang="en">3-room, full renovation</div>
           <p class="pkg-scope-text" data-lang="it">Trilocale completo: bagno, cucina, pavimenti e impianti, riscaldamento e raffrescamento, finiture premium e progettazione architettonica inclusa.</p>
@@ -728,7 +714,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">04</span>
         <div>
           <div class="pkg-name" data-lang="it">Quadrilocale, ristrutturazione grande</div><div class="pkg-name" data-lang="en">4-room, large renovation</div>
           <p class="pkg-scope-text" data-lang="it">Ristrutturazione completa di tutti gli ambienti, fino a 120 m², con serramenti e infissi nuovi, finiture su misura e coordinamento con l'architetto.</p>
@@ -743,7 +728,6 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
       </div>
 
       <div class="pkg">
-        <span class="pkg-num">05</span>
         <div>
           <div class="pkg-name" data-lang="it">Villa e immobili su misura</div><div class="pkg-name" data-lang="en">Villas and full properties</div>
           <p class="pkg-scope-text" data-lang="it">Villa, immobile o piano intero: ristrutturazione totale su misura, con team dedicato esclusivo e project manager assegnato.</p>
@@ -764,26 +748,27 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="rate" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">04</span> <span data-lang="it">Rate &amp; Bonus</span><span data-lang="en">Finance &amp; Tax Bonus</span></div>
+      <div class="kicker"><span data-lang="it">Rate &amp; Bonus</span><span data-lang="en">Finance &amp; Tax Bonus</span></div>
       <h2 class="display" data-lang="it">Ristruttura ora,<br><em>paga con calma.</em></h2>
       <h2 class="display" data-lang="en">Renovate now,<br><em>pay over time.</em></h2>
     </div>
 
-    <div class="fin-head reveal"><span data-lang="it">Partner finanziari</span><span data-lang="en">Financing partners</span></div>
-    <div class="fin-cards reveal">
-      <div class="fin-card">
-        <span class="pn" data-lang="it">Rate a milestone</span><span class="pn" data-lang="en">Milestone payments</span>
-        <div class="pr">0% · 30% + 40% + 30%</div>
-        <p data-lang="it">30% alla firma · 40% a metà lavori · 30% alla consegna. Nessun interesse, sempre disponibile.</p><p data-lang="en">30% on signing · 40% mid-works · 30% on delivery. No interest, always available.</p>
+    <div class="ed-grid reveal">
+      <div class="ed-item">
+        <div class="ed-label" data-lang="it">Sempre disponibile</div><div class="ed-label" data-lang="en">Always available</div>
+        <span class="ed-title" data-lang="it">Rate a milestone →</span><span class="ed-title" data-lang="en">Milestone payments →</span>
+        <p data-lang="it">30% alla firma, 40% a metà lavori, 30% alla consegna. Nessun interesse.</p><p data-lang="en">30% on signing, 40% mid-works, 30% on delivery. No interest.</p>
       </div>
-      <div class="fin-card">
-        <span class="pn">Klarna</span>
-        <div class="pr" data-lang="it">0% · 3 rate</div><div class="pr" data-lang="en">0% · 3 instalments</div>
+
+      <div class="ed-item">
+        <div class="ed-label" data-lang="it">Attivo ora</div><div class="ed-label" data-lang="en">Active now</div>
+        <span class="ed-title">Klarna →</span>
         <p data-lang="it">Paga in 3 rate senza interessi, direttamente al checkout. Noi incassiamo subito, tu paghi con calma.</p><p data-lang="en">Pay in 3 interest-free instalments at checkout. We get paid upfront, you pay at your own pace.</p>
       </div>
-      <div class="fin-card is-soon">
-        <span class="pn" data-lang="it">Compass / Banche</span><span class="pn" data-lang="en">Compass / Banks</span>
-        <div class="pr" data-lang="it">In arrivo</div><div class="pr" data-lang="en">Coming soon</div>
+
+      <div class="ed-item">
+        <div class="ed-label" data-lang="it">In arrivo</div><div class="ed-label" data-lang="en">Coming soon</div>
+        <span class="ed-title" data-lang="it">Compass / Banche →</span><span class="ed-title" data-lang="en">Compass / Banks →</span>
         <p data-lang="it">Finanziamenti fino a €60.000 per i lavori più grandi.</p><p data-lang="en">Financing up to €60,000 for larger renovations.</p>
       </div>
     </div>
@@ -797,16 +782,30 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section care" id="care" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">05</span> Ionix Care</div>
+      <div class="kicker">Ionix Care</div>
       <h2 class="display" data-lang="it">Manutenzione<br><em>programmata.</em></h2>
       <h2 class="display" data-lang="en">Planned<br><em>maintenance.</em></h2>
       <p class="lead" data-lang="it">Un abbonamento che tiene il tuo appartamento in ordine: controlli periodici, urgenze prioritarie e uno sconto sulle ristrutturazioni future.</p>
       <p class="lead" data-lang="en">A subscription that keeps your apartment in order: periodic checks, priority emergencies and a discount on future renovations.</p>
     </div>
-    <div class="care-mini reveal">
-      <div><div class="pk">Basic</div><div class="pp">€29<i>/mese</i></div><p data-lang="it">Controllo annuale, report sullo stato, urgenze entro 72h, sconto 5% sulle ristrutturazioni.</p><p data-lang="en">Annual check-up, condition report, emergencies within 72h, 5% off renovations.</p></div>
-      <div><div class="pk" data-lang="it">Plus · più scelto</div><div class="pk" data-lang="en">Plus · most chosen</div><div class="pp">€59<i>/mese</i></div><p data-lang="it">Due visite l'anno, piccoli interventi inclusi, urgenze in 48h, sconto 10%, WhatsApp dedicato.</p><p data-lang="en">Two visits a year, small works included, emergencies in 48h, 10% off, dedicated WhatsApp.</p></div>
-      <div><div class="pk">Premium</div><div class="pp">€99<i>/mese</i></div><p data-lang="it">Visite trimestrali, €500 di lavori inclusi, urgenze in 24h, sconto 15%, referente personale.</p><p data-lang="en">Quarterly visits, €500 of works included, emergencies in 24h, 15% off, personal contact.</p></div>
+    <div class="ed-grid reveal">
+      <div class="ed-item">
+        <div class="ed-label">Basic</div>
+        <span class="ed-title">€29<i>/mese</i></span>
+        <p data-lang="it">Controllo annuale, report sullo stato, urgenze entro 72h, sconto 5% sulle ristrutturazioni.</p><p data-lang="en">Annual check-up, condition report, emergencies within 72h, 5% off renovations.</p>
+      </div>
+
+      <div class="ed-item">
+        <div class="ed-label">Plus · <span data-lang="it">più scelto</span><span data-lang="en">most chosen</span></div>
+        <span class="ed-title">€59<i>/mese</i></span>
+        <p data-lang="it">Due visite l'anno, piccoli interventi inclusi, urgenze in 48h, sconto 10%, WhatsApp dedicato.</p><p data-lang="en">Two visits a year, small works included, emergencies in 48h, 10% off, dedicated WhatsApp.</p>
+      </div>
+
+      <div class="ed-item">
+        <div class="ed-label">Premium</div>
+        <span class="ed-title">€99<i>/mese</i></span>
+        <p data-lang="it">Visite trimestrali, €500 di lavori inclusi, urgenze in 24h, sconto 15%, referente personale.</p><p data-lang="en">Quarterly visits, €500 of works included, emergencies in 24h, 15% off, personal contact.</p>
+      </div>
     </div>
     <button class="btn-line reveal" data-pkg="Ionix Care" data-lang="it">Scopri Ionix Care →</button><button class="btn-line reveal" data-pkg="Ionix Care" data-lang="en">Explore Ionix Care →</button>
   </div>
@@ -816,7 +815,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="contatti" data-sec style="background:var(--bone-2)">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">06</span> <span data-lang="it">Contatti</span><span data-lang="en">Contact</span></div>
+      <div class="kicker"><span data-lang="it">Contatti</span><span data-lang="en">Contact</span></div>
       <h2 class="display" data-lang="it">Sopralluogo gratuito<br><em>in tutta Italia.</em></h2>
       <h2 class="display" data-lang="en">Free site visit<br><em>across Italy.</em></h2>
     </div>
@@ -879,7 +878,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
 <section class="section" id="faq" data-sec>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="kicker"><span class="n">07</span> <span data-lang="it">Domande frequenti</span><span data-lang="en">FAQ</span></div>
+      <div class="kicker"><span data-lang="it">Domande frequenti</span><span data-lang="en">FAQ</span></div>
       <h2 class="display" data-lang="it">Le domande<br><em>che ci fanno tutti.</em></h2>
       <h2 class="display" data-lang="en">The questions<br><em>everyone asks.</em></h2>
     </div>
@@ -1112,7 +1111,7 @@ footer{background:var(--ink);color:#9C9488;padding:clamp(56px,8vh,90px) var(--pa
     stImgs.forEach(function(im, k){ im.classList.toggle('on', k === i); });
     ivDots.forEach(function(d, k){ d.classList.toggle('on', k === i); });
     var r = rows[i], lang = document.body.getAttribute('data-lang');
-    ivCap.innerHTML = r.querySelector('.rn').textContent + ' · <b>' + (lang === 'en' ? r.dataset.capEn : r.dataset.capIt) + '</b>';
+    ivCap.innerHTML = '<b>' + (lang === 'en' ? r.dataset.capEn : r.dataset.capIt) + '</b>';
   }
   rows.forEach(function(r, i){
     r.addEventListener('click', function(){ pickRow(i); });
